@@ -4,7 +4,7 @@
 
 Analisis data transaksi toko online (UCI Online Retail II): prediksi churn pelanggan, segmentasi K-Means (RFM), dan association rule mining (FP-Growth).
 
-- 👤 **Nama:** [isi nama lengkap]
+- 👤 **Nama:** Mirdha Aulia Zahra
 - 🆔 **NPM:** 2408107010115
 - 📚 **Mata kuliah:** Data Mining
 - 🔗 **Notebook (sudah dijalankan):** [Google Colab](https://colab.research.google.com/drive/1LJKJkFUZpyHKp1XVqWzElgFTJ3-gckh2)
