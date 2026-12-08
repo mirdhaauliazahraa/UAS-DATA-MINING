@@ -1,0 +1,14 @@
+# Dataset (diunduh otomatis oleh kode)
+*.xlsx
+*.pkl
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
